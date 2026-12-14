@@ -1,0 +1,39 @@
+# ===== .NET 构建产物 =====
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ===== 发布产物 =====
+publish/
+*.pubxml
+*.publishproj
+
+# ===== 前端依赖与构建产物 =====
+frontend/node_modules/
+# wwwroot 由 `npm run build` 生成（vite 输出到 src/LocalDocs.Host/wwwroot）
+src/LocalDocs.Host/wwwroot/
+dist/
+*.tsbuildinfo
+.vite/
+
+# ===== 运行时数据（应用首次启动自动生成） =====
+data/
+*.log
+
+# ===== IDE / 编辑器 =====
+.vs/
+# .vscode 中的 launch.json / tasks.json 属于项目共享配置，予以保留
+.vscode/*.local.json
+
+# ===== 操作系统生成文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 临时验证目录 =====
+.qa/
